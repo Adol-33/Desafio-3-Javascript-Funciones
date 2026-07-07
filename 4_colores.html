@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="author" content="Adolfo Antequera" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colores</title>
+  </head>
+  <body>
+    <header style="background-color: gray; color: white; padding: 1em">
+      <h1>Hacer click sobre cada uno de los cuadros</h1>
+    </header>
+    <div
+      id="d-1"
+      style="background-color: blue; width: 200px; height: 200px"
+    ></div>
+    <div
+      id="d-2"
+      style="background-color: red; width: 200px; height: 200px"
+    ></div>
+    <div
+      id="d-3"
+      style="background-color: green; width: 200px; height: 200px"
+    ></div>
+    <div
+      id="d-4"
+      style="background-color: yellow; width: 200px; height: 200px"
+    ></div>
+    <script>
+      <!-- Agregar Evento -->
+      const $divUno = document.querySelector("#d-1");
+      const $divDos = document.querySelector("#d-2");
+      const $divTres = document.querySelector("#d-3");
+      const $divCuatro = document.querySelector("#d-4");
+
+      $divUno.addEventListener(
+        "click",
+        () => ($divUno.style.backgroundColor = "black"),
+      );
+      $divDos.addEventListener(
+        "click",
+        () => ($divDos.style.backgroundColor = "black"),
+      );
+      $divTres.addEventListener(
+        "click",
+        () => ($divTres.style.backgroundColor = "black"),
+      );
+      $divCuatro.addEventListener(
+        "click",
+        () => ($divCuatro.style.backgroundColor = "black"),
+      );
+    </script>
+  </body>
+</html>
