@@ -44,7 +44,7 @@
       const $div = document.querySelector("#key");
       const $newDiv = document.createElement("div");
       document.addEventListener("keydown", (e) => {
-        if (e.key == "a") {
+        if (e.key === "a") {
           console.log(e.key);
           $div.style.backgroundColor = "pink";
         } else if (e.key === "s") {
